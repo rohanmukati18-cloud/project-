@@ -204,6 +204,47 @@ nav{
 .row3 small{
     color: gray;
 }
+.bus-card{
+
+background:white;
+padding:20px;
+margin-top:20px;
+border-radius:15px;
+box-shadow:0 5px 10px rgba(0,0,0,.2);
+
+}
+
+.bus-card img{
+
+width:300px;
+height:180px;
+border-radius:10px;
+
+}
+
+.bus-card button{
+
+background:orange;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:8px;
+cursor:pointer;
+
+}
+.result{
+    width:80%;
+    margin:30px auto;
+    display:none;
+}
+
+.bus-card{
+
+display:flex;
+gap:20px;
+align-items:center;
+
+}
 
 </style>
 </head>
@@ -249,9 +290,8 @@ nav{
 </select>
 
 <select onchange="goPage(this.value)" class="sign-in">
-  <option value="">register</option>
-  <option value="login.html">Login as user</option>
-  <option value="register.html">Register as partner</option>
+  <option value="2_login.html">Login</option>
+  <option value="3_signup.html">Sign Up</option>
 </select>
 
 
@@ -263,6 +303,7 @@ nav{
   </div>
 
   <div class="search-box">
+    
 
   <div class="row1">
     <div class="field">
@@ -291,7 +332,7 @@ nav{
       </select>
     </div>
 
-    <button class="search-btn">🔍 Search</button>
+   <button class="search-btn" onclick="searchBus()">🔍 Search</button>
   </div>
 
   <div class="row2">
@@ -307,7 +348,81 @@ nav{
     <div>🎧 24/7 Support<br><small>We are here to help</small></div>
     <div>✔ Trusted<br><small>Trusted by millions</small></div>
   </div>
+  <div id="result" style="display:none; margin-top:30px;">
+
+    <h2>Available Buses</h2>
+
+    <!-- Bus 1 -->
+    <div class="bus-card">
+
+     <button class="view-btn" onclick="viewDetails(1)">
+View Details
+</button>
+
+<button class="view-btn" onclick="bookNow()">
+Book Now
+</button>
+
+    </div>
 
 </div>
+  
+
+</div>
+<script>
+
+// Login/Register Page Redirect
+function goPage(page){
+
+    if(page!=""){
+        window.location.href = page;
+    }
+
+}
+
+function searchBus(){
+
+    let from = document.querySelectorAll(".field input")[0].value.trim();
+    let to = document.querySelectorAll(".field input")[1].value.trim();
+    let date = document.querySelectorAll(".field input")[2].value;
+
+    if(from=="" || to==""){
+
+        alert("Please enter source and destination.");
+        return;
+
+    }
+
+    document.getElementById("result").style.display="block";
+
+    document.getElementById("result").scrollIntoView({
+        behavior:"smooth"
+    });
+
+}
+
+// Swap Source & Destination
+let swap=document.querySelector(".swap");
+function bookNow(){
+    window.location.href="4_booking.html";
+}
+function viewDetails(id){
+
+    localStorage.setItem("selectedBus",id);
+
+    window.location.href="5_bus-details.html";
+
+}
+swap.onclick=function(){
+
+    let from=document.querySelectorAll(".field input")[0];
+    let to=document.querySelectorAll(".field input")[1];
+
+    let temp=from.value;
+    from.value=to.value;
+    to.value=temp;
+
+}
+</script>
 </body>
 </html>
