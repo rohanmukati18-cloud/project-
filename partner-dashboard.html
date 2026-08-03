@@ -1,0 +1,457 @@
+<!-- ============================
+Partner Dashboard
+Part 3A
+partner-dashboard.html
+============================= -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Partner Dashboard | TravelHub</title>
+
+    <link rel="stylesheet" href="css/partner.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+
+</head>
+
+<body>
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <img src="images/logo.png" alt="">
+
+            <h2>TravelHub</h2>
+
+            <span>Partner Panel</span>
+
+        </div>
+
+        <ul>
+
+            <li class="active">
+
+                <a href="partner-dashboard.html">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Dashboard
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="add-bus.html">
+
+                    <i class="fa-solid fa-bus"></i>
+
+                    Add Bus
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="add-flight.html">
+
+                    <i class="fa-solid fa-plane"></i>
+
+                    Add Flight
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="add-hotel.html">
+
+                    <i class="fa-solid fa-hotel"></i>
+
+                    Add Hotel
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="my-services.html">
+
+                    <i class="fa-solid fa-layer-group"></i>
+
+                    My Services
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="bookings.html">
+
+                    <i class="fa-solid fa-ticket"></i>
+
+                    Bookings
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="profile.html">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    Profile
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="about.html">
+
+                    <i class="fa-solid fa-circle-info"></i>
+
+                    About
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="contact.html">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    Contact
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="index.html">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="main">
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>
+
+                    Welcome Partner 👋
+
+                </h1>
+
+                <p>
+
+                    Manage your buses, flights and hotels.
+
+                </p>
+
+            </div>
+
+            <div class="top-right">
+
+                <button>
+
+                    <i class="fa-solid fa-bell"></i>
+
+                </button>
+
+                <button>
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                </button>
+
+                <div class="profile">
+
+                    <img src="images/profile.png">
+
+                    <div>
+
+                        <h4 id="partnerName">
+
+                            Loading...
+
+                        </h4>
+
+                        <span>
+
+                            Partner
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- ================= DASHBOARD CARDS ================= -->
+
+        <section class="cards">
+
+            <div class="card">
+
+                <div>
+
+                    <h3 id="totalBus">
+
+                        0
+
+                    </h3>
+
+                    <p>
+
+                        Total Buses
+
+                    </p>
+
+                </div>
+
+                <i class="fa-solid fa-bus"></i>
+
+            </div>
+
+            <div class="card">
+
+                <div>
+
+                    <h3 id="totalFlight">
+
+                        0
+
+                    </h3>
+
+                    <p>
+
+                        Total Flights
+
+                    </p>
+
+                </div>
+
+                <i class="fa-solid fa-plane"></i>
+
+            </div>
+
+            <div class="card">
+
+                <div>
+
+                    <h3 id="totalHotel">
+
+                        0
+
+                    </h3>
+
+                    <p>
+
+                        Total Hotels
+
+                    </p>
+
+                </div>
+
+                <i class="fa-solid fa-hotel"></i>
+
+            </div>
+
+            <div class="card">
+
+                <div>
+
+                    <h3 id="totalBooking">
+
+                        0
+
+                    </h3>
+
+                    <p>
+
+                        Total Bookings
+
+                    </p>
+
+                </div>
+
+                <i class="fa-solid fa-ticket"></i>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= QUICK ACTION ================= -->
+
+        <section class="quick-actions">
+
+            <a href="add-bus.html" class="action-card">
+
+                <i class="fa-solid fa-bus"></i>
+
+                <h3>Add Bus</h3>
+
+            </a>
+
+            <a href="add-flight.html" class="action-card">
+
+                <i class="fa-solid fa-plane"></i>
+
+                <h3>Add Flight</h3>
+
+            </a>
+
+            <a href="add-hotel.html" class="action-card">
+
+                <i class="fa-solid fa-hotel"></i>
+
+                <h3>Add Hotel</h3>
+
+            </a>
+
+            <a href="my-services.html" class="action-card">
+
+                <i class="fa-solid fa-layer-group"></i>
+
+                <h3>My Services</h3>
+
+            </a>
+
+        </section>
+
+
+
+        <!-- ================= RECENT SERVICES ================= -->
+
+        <section class="recent-services">
+
+            <div class="section-title">
+
+                <h2>
+
+                    My Recent Services
+
+                </h2>
+
+            </div>
+
+            <div id="serviceContainer">
+
+                <!--
+
+                MongoDB Data
+
+                Will Come Here Automatically
+
+                -->
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= RECENT BOOKINGS ================= -->
+
+        <section class="recent-bookings">
+
+            <div class="section-title">
+
+                <h2>
+
+                    Recent Bookings
+
+                </h2>
+
+            </div>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Customer</th>
+
+                        <th>Service</th>
+
+                        <th>Date</th>
+
+                        <th>Amount</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="bookingTable">
+
+                    <!--
+
+                    MongoDB Data
+
+                    -->
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="js/partner.js"></script>
+
+</body>
+
+</html>

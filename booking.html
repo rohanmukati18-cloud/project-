@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Book Bus | TravelHub</title>
+
+<link rel="stylesheet" href="css/booking.css">
+
+</head>
+
+<body>
+
+<div class="booking-container">
+
+<h1>Bus Booking</h1>
+
+<form id="bookingForm">
+
+<div class="left">
+
+<h2>Passenger Details</h2>
+
+<input
+type="text"
+id="passengerName"
+placeholder="Passenger Name"
+required>
+
+<input
+type="number"
+id="passengerAge"
+placeholder="Age"
+required>
+
+<select id="passengerGender">
+
+<option value="Male">Male</option>
+
+<option value="Female">Female</option>
+
+<option value="Other">Other</option>
+
+</select>
+
+<input
+type="tel"
+id="mobile"
+placeholder="Mobile Number"
+required>
+
+<input
+type="email"
+id="email"
+placeholder="Email Address"
+required>
+
+<input
+type="date"
+id="journeyDate"
+required>
+
+</div>
+
+<div class="right">
+
+<h2>Seat Selection</h2>
+
+<div id="seatContainer">
+
+<!-- Seats JS se aayengi -->
+
+</div>
+
+<h2>Booking Summary</h2>
+
+<div class="summary">
+
+<p>
+
+<span>Selected Seats</span>
+
+<span id="selectedSeats">
+
+0
+
+</span>
+
+</p>
+
+<p>
+
+<span>Total Amount</span>
+
+<span>
+
+₹<span id="totalAmount">
+
+0
+
+</span>
+
+</span>
+
+</p>
+
+</div>
+
+
+</span>
+
+</p>
+
+<button type="submit">
+
+Proceed To Payment
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+<script src="js/booking.js"></script>
+
+</body>
+
+</html>

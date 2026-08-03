@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Add Flight | TravelHub Partner</title>
+
+<link rel="stylesheet" href="css/service-form.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<div class="form-container">
+
+
+<h1>
+<i class="fa-solid fa-plane"></i>
+Add Flight Service
+</h1>
+
+
+
+<form id="flightForm" enctype="multipart/form-data">
+
+
+
+<!-- FLIGHT INFORMATION -->
+
+
+<h2>Flight Information</h2>
+
+
+<div class="input-grid">
+
+
+<div>
+
+<label>Airline Name</label>
+
+<input
+type="text"
+id="airlineName"
+placeholder="Example: Air India"
+required>
+
+</div>
+
+
+
+
+<div>
+
+<label>Flight Number</label>
+
+<input
+type="text"
+id="flightNumber"
+placeholder="AI-202">
+
+</div>
+
+
+
+
+<div>
+
+<label>Aircraft Type</label>
+
+<select id="aircraftType">
+
+
+<option>Airbus A320</option>
+
+<option>Boeing 737</option>
+
+<option>Boeing 777</option>
+
+<option>Other</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+<div>
+
+<label>Total Seats</label>
+
+<input
+type="number"
+id="totalSeats"
+placeholder="180">
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+<!-- ROUTE DETAILS -->
+
+
+<h2>Flight Route</h2>
+
+
+<div class="input-grid">
+
+
+<div>
+
+<label>Departure Airport</label>
+
+<input
+type="text"
+id="fromAirport"
+placeholder="Delhi Airport">
+
+</div>
+
+
+
+
+<div>
+
+<label>Arrival Airport</label>
+
+<input
+type="text"
+id="toAirport"
+placeholder="Mumbai Airport">
+
+</div>
+
+
+
+
+
+<div>
+
+<label>Departure Time</label>
+
+<input
+type="time"
+id="departureTime">
+
+</div>
+
+
+
+
+
+<div>
+
+<label>Arrival Time</label>
+
+<input
+type="time"
+id="arrivalTime">
+
+</div>
+
+
+
+
+<div>
+
+<label>Flight Duration</label>
+
+<input
+type="text"
+id="duration"
+placeholder="2h 15min">
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- SERVICES -->
+
+
+<h2>Flight Facilities</h2>
+
+
+<div class="checkbox-group">
+
+
+
+<label>
+
+<input
+type="checkbox"
+value="Meal">
+
+Meal
+
+</label>
+
+
+
+
+<label>
+
+<input
+type="checkbox"
+value="WiFi">
+
+WiFi
+
+</label>
+
+
+
+
+<label>
+
+<input
+type="checkbox"
+value="Entertainment">
+
+Entertainment
+
+</label>
+
+
+
+
+<label>
+
+<input
+type="checkbox"
+value="Extra Baggage">
+
+Extra Baggage
+
+</label>
+
+
+
+
+<label>
+
+<input
+type="checkbox"
+value="Charging Port">
+
+Charging Port
+
+</label>
+
+
+
+
+<label>
+
+<input
+type="checkbox"
+value="Premium Seat">
+
+Premium Seat
+
+</label>
+
+
+
+</div>
+
+
+
+
+
+
+<!-- PRICE -->
+
+
+<h2>Pricing</h2>
+
+
+<div class="input-grid">
+
+
+
+<div>
+
+<label>Ticket Price</label>
+
+<input
+type="number"
+id="ticketPrice"
+placeholder="5000">
+
+</div>
+
+
+
+
+<div>
+
+<label>Available Seats</label>
+
+<input
+type="number"
+id="availableSeats">
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- IMAGE -->
+
+
+<h2>Flight Image</h2>
+
+
+<input
+type="file"
+id="flightImage"
+accept="image/*">
+
+
+
+
+
+
+<button type="submit">
+
+
+<i class="fa-solid fa-plus"></i>
+
+Add Flight
+
+
+</button>
+
+
+
+
+
+
+</form>
+
+
+</div>
+
+
+
+<script src="js/flight.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bookings | TravelHub Partner</title>
+
+
+<link rel="stylesheet" href="css/bookings.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+
+<!-- HEADER -->
+
+<header class="top-header">
+
+
+<div>
+
+<h1>
+
+<i class="fa-solid fa-ticket"></i>
+
+Customer Bookings
+
+</h1>
+
+
+<p>
+
+Manage your bus, hotel and flight bookings
+
+</p>
+
+</div>
+
+
+
+<a href="partner-dashboard.html">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+Dashboard
+
+</a>
+
+
+
+</header>
+
+
+
+
+
+
+<!-- FILTER -->
+
+
+<section class="filter-box">
+
+
+<button onclick="filterBooking('all')">
+
+All
+
+</button>
+
+
+<button onclick="filterBooking('Bus')">
+
+Bus
+
+</button>
+
+
+<button onclick="filterBooking('Hotel')">
+
+Hotel
+
+</button>
+
+
+<button onclick="filterBooking('Flight')">
+
+Flight
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- SEARCH -->
+
+
+<div class="search-box">
+
+
+<input 
+type="text"
+id="searchBooking"
+placeholder="Search customer name...">
+
+
+
+<button onclick="searchBooking()">
+
+<i class="fa-solid fa-search"></i>
+
+Search
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- BOOKING TABLE -->
+
+
+<div class="table-box">
+
+
+<table>
+
+
+<thead>
+
+
+<tr>
+
+
+<th>Booking ID</th>
+
+<th>Customer</th>
+
+<th>Service</th>
+
+<th>Date</th>
+
+<th>Amount</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+
+</tr>
+
+
+</thead>
+
+
+
+
+<tbody id="bookingData">
+
+
+
+<!-- Javascript Data -->
+
+
+</tbody>
+
+
+
+
+</table>
+
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+<script src="js/bookings.js"></script>
+
+
+</body>
+
+
+</html>

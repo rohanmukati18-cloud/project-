@@ -1,0 +1,603 @@
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',Arial,sans-serif;
+
+}
+
+
+body{
+
+background:#f1f5f9;
+
+}
+
+
+
+/* =====================
+        NAVBAR
+===================== */
+
+
+nav{
+
+height:75px;
+
+background:white;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:0 60px;
+
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+
+
+.logo{
+
+font-size:28px;
+
+font-weight:700;
+
+color:#2563eb;
+
+}
+
+
+
+.links{
+
+display:flex;
+
+gap:30px;
+
+}
+
+
+
+.links a{
+
+text-decoration:none;
+
+color:#334155;
+
+font-size:16px;
+
+}
+
+
+
+.links a:hover,
+.links .active{
+
+color:#2563eb;
+
+font-weight:600;
+
+}
+
+
+
+
+
+/* =====================
+        HERO
+===================== */
+
+
+/* =====================
+        HERO
+===================== */
+
+.hero{
+
+height:350px;
+
+background:
+linear-gradient(
+rgba(15,23,42,.65),
+rgba(15,23,42,.65)
+),
+url("../images/bus-bg.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+color:white;
+
+}
+
+
+
+.hero h1{
+
+font-size:42px;
+
+margin-bottom:10px;
+
+}
+
+
+
+.hero p{
+
+font-size:18px;
+
+margin-bottom:30px;
+
+}
+
+
+
+/* =====================
+        SEARCH BOX
+===================== */
+
+
+.search-box{
+
+background:white;
+
+padding:15px;
+
+border-radius:50px;
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+}
+
+
+
+.search-box input{
+
+width:220px;
+
+padding:15px 20px;
+
+border:none;
+
+outline:none;
+
+font-size:15px;
+
+color:#334155;
+
+border-radius:30px;
+
+background:#f8fafc;
+
+}
+
+
+
+.search-box input:focus{
+
+background:white;
+
+box-shadow:0 0 0 2px #2563eb;
+
+}
+
+
+
+
+.search-box button{
+
+padding:15px 25px;
+
+border:none;
+
+border-radius:30px;
+
+background:#2563eb;
+
+color:white;
+
+font-size:16px;
+
+cursor:pointer;
+
+display:flex;
+
+align-items:center;
+
+gap:8px;
+
+}
+
+
+
+.search-box button:hover{
+
+background:#1d4ed8;
+
+}
+
+
+
+
+
+
+/* =====================
+        BUS SECTION
+===================== */
+
+
+.bus-section{
+
+padding:50px 70px;
+
+}
+
+
+
+.bus-section h2{
+
+font-size:32px;
+
+color:#1e293b;
+
+margin-bottom:30px;
+
+}
+
+
+
+
+.bus-container{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:30px;
+
+}
+
+
+
+
+
+/* =====================
+        BUS CARD
+===================== */
+
+
+.bus-card{
+
+background:white;
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+transition:.3s;
+
+}
+
+
+
+.bus-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+
+
+
+.bus-card img{
+
+width:100%;
+
+height:200px;
+
+object-fit:cover;
+
+}
+
+
+
+
+
+.bus-content{
+
+padding:25px;
+
+}
+
+
+
+.bus-content h2{
+
+font-size:22px;
+
+color:#1e293b;
+
+margin-bottom:15px;
+
+}
+
+
+
+.bus-content p{
+
+color:#64748b;
+
+margin:12px 0;
+
+font-size:15px;
+
+}
+
+
+
+.bus-content i{
+
+color:#2563eb;
+
+margin-right:8px;
+
+}
+
+
+
+
+.bus-content h3{
+
+font-size:25px;
+
+color:#16a34a;
+
+margin:20px 0;
+
+}
+
+
+
+
+.bus-content button{
+
+width:100%;
+
+padding:13px;
+
+border:none;
+
+background:#2563eb;
+
+color:white;
+
+border-radius:10px;
+
+font-size:16px;
+
+cursor:pointer;
+
+}
+
+
+
+.bus-content button:hover{
+
+background:#1d4ed8;
+
+}
+
+
+
+
+
+/* =====================
+        RESPONSIVE
+===================== */
+
+
+@media(max-width:1000px){
+
+
+.bus-container{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+
+}
+
+
+
+@media(max-width:700px){
+
+
+nav{
+
+padding:0 20px;
+
+}
+
+
+
+.links{
+
+gap:12px;
+
+}
+
+
+
+.hero input{
+
+width:90%;
+
+}
+
+
+
+.bus-section{
+
+padding:30px 20px;
+
+}
+
+
+
+.bus-container{
+
+grid-template-columns:1fr;
+
+}
+
+
+
+}
+/* ===============================
+        SEARCH BOX
+================================= */
+
+.search-box{
+
+    width:90%;
+
+    max-width:1200px;
+
+    background:#fff;
+
+    margin-top:35px;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    gap:15px;
+
+    align-items:center;
+
+    justify-content:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+}
+
+.input-group{
+
+    flex:1;
+
+    display:flex;
+
+    align-items:center;
+
+    background:#f8fafc;
+
+    border:1px solid #dbeafe;
+
+    border-radius:12px;
+
+    padding:0 15px;
+
+}
+
+.input-group i{
+
+    color:#2563eb;
+
+    font-size:18px;
+
+    margin-right:10px;
+
+}
+
+.input-group input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    padding:15px 5px;
+
+    font-size:15px;
+
+}
+
+#searchBtn{
+
+    padding:15px 30px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#2563eb;
+
+    color:#fff;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#searchBtn:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+}
+
+@media(max-width:900px){
+
+.search-box{
+
+    flex-direction:column;
+
+}
+
+.input-group{
+
+    width:100%;
+
+}
+
+#searchBtn{
+
+    width:100%;
+
+}
+
+}

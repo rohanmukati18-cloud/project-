@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TravelHub E-Ticket</title>
+
+<link rel="stylesheet" href="css/ticket.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="ticket-container">
+
+<div class="ticket-header">
+
+<h1>🚌 TravelHub E-Ticket</h1>
+
+<p>Your Booking is Confirmed</p>
+
+</div>
+
+<div id="ticketDetails">
+
+Loading Ticket...
+
+</div>
+
+<div class="ticket-footer">
+
+<button onclick="window.print()">
+
+<i class="fa-solid fa-print"></i>
+
+Print Ticket
+
+</button>
+
+<button id="downloadPDF">
+
+<i class="fa-solid fa-download"></i>
+
+Download PDF
+
+</button>
+
+</div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<script src="js/ticket.js"></script>
+
+</body>
+
+</html>

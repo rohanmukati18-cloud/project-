@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Add Hotel | TravelHub Partner</title>
+
+<link rel="stylesheet" href="css/service-form.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<div class="form-container">
+
+
+<h1>
+<i class="fa-solid fa-hotel"></i>
+Add Hotel Service
+</h1>
+
+
+
+
+<form id="hotelForm" enctype="multipart/form-data">
+
+
+
+<!-- HOTEL INFORMATION -->
+
+
+<h2>Hotel Information</h2>
+
+    <input type="text" id="partnerId" placeholder="Partner ID" required>
+
+    <input type="text" id="hotelName" placeholder="Hotel Name" required>
+
+    <input type="text" id="hotelContact" placeholder="Contact Number" required>
+
+    <input type="text" id="location" placeholder="City" required>
+
+    <textarea id="address" placeholder="Full Address"></textarea>
+
+    <select id="roomType">
+        <option>Single</option>
+        <option>Double</option>
+        <option>Deluxe</option>
+        <option>Suite</option>
+    </select>
+
+    <input type="number" id="totalRooms" placeholder="Total Rooms">
+
+    <input type="number" id="roomPrice" placeholder="Room Price">
+
+    <input type="number" id="availableRooms" placeholder="Available Rooms">
+
+    <div class="checkbox-group">
+
+        <label><input type="checkbox" value="WiFi"> WiFi</label>
+
+        <label><input type="checkbox" value="Parking"> Parking</label>
+
+        <label><input type="checkbox" value="Swimming Pool"> Swimming Pool</label>
+
+        <label><input type="checkbox" value="Restaurant"> Restaurant</label>
+
+        <label><input type="checkbox" value="AC"> AC</label>
+
+    </div>
+
+    <textarea id="description" placeholder="Description"></textarea>
+
+    <input type="file" id="hotelImage" accept="image/*">
+
+    <button type="submit">
+        Add Hotel
+    </button>
+
+</form>
+
+
+
+</div>
+
+
+
+<script src="js/hotel.js"></script>
+
+
+</body>
+
+</html>

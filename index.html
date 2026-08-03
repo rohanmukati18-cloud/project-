@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TravelHub | Book Buses, Flights & Hotels</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="container nav-container">
+
+            <a href="#" class="logo">
+
+                <img src="images/logo.png" alt="logo">
+
+                <span>TravelHub</span>
+
+            </a>
+
+            <nav class="navbar">
+
+                <ul>
+
+                    <li><a class="active" href="#">Home</a></li>
+
+                    <li><a href="buses.html">Buses</a></li>
+
+                    <li><a href="flight.html">Flights</a></li>
+
+                    <li><a href="hotel.html">Hotels</a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li><a href="contact.html">Contact</a></li>
+
+                    <li>
+                        <a href="login.html" class="login-btn">
+                            Login
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="partner-login.html" class="partner-btn">
+                            <i class="fa-solid fa-handshake"></i>
+                            Partner Login
+                        </a>
+                    </li>
+
+
+                    
+                </ul>
+
+            </nav>
+
+            <div class="menu-btn">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>
+
+                Explore India With TravelHub
+
+            </h1>
+
+            <p>
+
+                Book Buses, Flights & Hotels At Best Prices
+
+            </p>
+
+
+
+            <!-- SERVICE BUTTONS -->
+
+            <div class="service-tabs">
+
+                <button class="tab-btn active" data-target="bus">
+
+                    <i class="fa-solid fa-bus"></i>
+
+                    Bus
+
+                </button>
+
+                <button class="tab-btn" data-target="flight">
+
+                    <i class="fa-solid fa-plane"></i>
+
+                    Flight
+
+                </button>
+
+                <button class="tab-btn" data-target="hotel">
+
+                    <i class="fa-solid fa-hotel"></i>
+
+                    Hotel
+
+                </button>
+
+            </div>
+
+
+
+            <!-- SEARCH CARD -->
+
+            <div class="search-card">
+
+                <!-- BUS -->
+
+                <form id="bus" class="search-form active-form">
+
+                    <div class="input-box">
+
+                        <label>From</label>
+
+                        <input type="text" placeholder="City">
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>To</label>
+
+                        <input type="text" placeholder="Destination">
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Date</label>
+
+                        <input type="date">
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Passengers</label>
+
+                        <input type="number" value="1">
+
+                    </div>
+
+                    <button class="search-btn">
+
+                        Search Buses
+
+                    </button>
+
+                </form>
+
+
+
+                <!-- FLIGHT -->
+
+                <form id="flight" class="search-form">
+
+                    <div class="input-box">
+
+                        <label>From</label>
+
+                        <input type="text" placeholder="Airport">
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>To</label>
+
+                        <input type="text" placeholder="Airport">
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Departure</label>
+
+                        <input type="date">
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Travellers</label>
+
+                        <input type="number" value="1">
+
+                    </div>
+
+                    <button class="search-btn">
+
+                        Search Flights
+
+                    </button>
+
+                </form>
+
+
+
+                <!-- HOTEL -->
+
+                <form id="hotel" class="search-form">
+
+                    <div class="input-box">
+
+                        <label>Destination</label>
+
+                        <input type="text" placeholder="City">
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Check In</label>
+
+                        <input type="date">
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Check Out</label>
+
+                        <input type="date">
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Guests</label>
+
+                        <input type="number" value="2">
+
+                    </div>
+
+                    <button class="search-btn">
+
+                        Search Hotels
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= WHY CHOOSE US ================= -->
+
+    <section class="why">
+
+        <div class="container">
+
+            <h2>
+
+                Why Choose TravelHub
+
+            </h2>
+
+            <div class="why-grid">
+
+                <div class="card">
+
+                    <i class="fa-solid fa-wallet"></i>
+
+                    <h3>Best Price</h3>
+
+                    <p>
+
+                        Get the lowest fares for buses,
+                        flights and hotels.
+
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <h3>Secure Booking</h3>
+
+                    <p>
+
+                        Safe and encrypted online
+                        payment system.
+
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <i class="fa-solid fa-bolt"></i>
+
+                    <h3>Instant Confirmation</h3>
+
+                    <p>
+
+                        Receive booking confirmation
+                        within seconds.
+
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                    <h3>24/7 Support</h3>
+
+                    <p>
+
+                        Our support team is available
+                        anytime.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="container footer-grid">
+
+            <div>
+
+                <h2>TravelHub</h2>
+
+                <p>
+
+                    Book your dream journey with
+                    TravelHub.
+
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <a href="#">Home</a>
+
+                <a href="#">Buses</a>
+
+                <a href="#">Flights</a>
+
+                <a href="#">Hotels</a>
+
+            </div>
+
+            <div>
+
+                <h3>Support</h3>
+
+                <a href="#">About</a>
+
+                <a href="#">Contact</a>
+
+                <a href="#">Privacy Policy</a>
+
+                <a href="#">Terms</a>
+
+            </div>
+
+            <div>
+
+                <h3>Follow Us</h3>
+
+                <div class="social">
+
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            © 2026 TravelHub. All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>TravelHub Payment</title>
+
+<link rel="stylesheet"
+href="css/payment.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="payment-container">
+
+<h1>Complete Your Payment</h1>
+
+<div id="bookingSummary" class="summary-box">
+
+Loading Booking...
+
+</div>
+
+<div class="payment-method">
+
+<h2>Select Payment Method</h2>
+
+<label>
+
+<input
+type="radio"
+name="paymentMethod"
+value="UPI"
+checked>
+
+UPI
+
+</label>
+
+<label>
+
+<input
+type="radio"
+name="paymentMethod"
+value="QR">
+
+QR Code
+
+</label>
+
+</div>
+
+<div class="upi-box">
+
+<h3>UPI ID</h3>
+
+<p id="upiId">
+
+travelhub@upi
+
+</p>
+
+<button id="copyUPI">
+
+Copy UPI ID
+
+</button>
+
+</div>
+
+<div class="qr-box">
+
+<h3>Scan & Pay</h3>
+
+<div id="qrcode"></div>
+
+</div>
+
+<button
+id="payBtn">
+
+Proceed Payment
+
+</button>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script src="js/payment.js"></script>
+
+</body>
+
+</html>

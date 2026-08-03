@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Add Bus | TravelHub Partner</title>
+
+<link rel="stylesheet" href="css/service-form.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<div class="form-container">
+
+
+<h1>
+<i class="fa-solid fa-bus"></i>
+Add Bus Service
+</h1>
+
+
+
+<form id="busForm" enctype="multipart/form-data">
+
+
+
+<!-- BUS INFORMATION -->
+
+
+<h2>Bus Information</h2>
+
+
+<div class="input-grid">
+
+
+<div>
+<label>Bus Name</label>
+<input type="text" id="busName" placeholder="Enter bus name" required>
+</div>
+
+
+
+<div>
+<label>Bus Number Plate</label>
+<input type="text" id="busNumber" placeholder="MP09 AB 1234" required>
+</div>
+
+
+
+<div>
+<label>Bus Type</label>
+
+<select id="busType">
+
+<option>AC Sleeper</option>
+<option>AC Seater</option>
+<option>Volvo</option>
+<option>Non AC</option>
+
+</select>
+
+</div>
+
+
+
+<div>
+<label>Total Seats</label>
+
+<input type="number" id="seats" placeholder="40">
+
+</div>
+
+
+</div>
+
+
+
+
+<!-- DRIVER DETAILS -->
+
+
+<h2>Driver Details</h2>
+
+
+<div class="input-grid">
+
+
+<div>
+
+<label>Driver Name</label>
+
+<input type="text" id="driverName">
+
+</div>
+
+
+
+<div>
+
+<label>Driver Mobile Number</label>
+
+<input type="number" id="driverNumber">
+
+</div>
+
+
+</div>
+
+
+
+
+
+<!-- ROUTE DETAILS -->
+
+
+<h2>Route Details</h2>
+
+
+<div class="input-grid">
+
+
+<div>
+
+<label>From</label>
+
+<input type="text" id="from">
+
+</div>
+
+
+
+<div>
+
+<label>Destination</label>
+
+<input type="text" id="destination">
+
+</div>
+
+
+
+
+<div>
+
+<label>Departure Time</label>
+
+<input type="time" id="departure">
+
+</div>
+
+
+
+<div>
+
+<label>Arrival Time</label>
+
+<input type="time" id="arrival">
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<!-- SERVICE -->
+
+
+<h2>Bus Facilities</h2>
+
+
+
+<div class="checkbox-group">
+
+
+<label>
+<input type="checkbox" value="AC">
+AC
+</label>
+
+
+
+<label>
+<input type="checkbox" value="WiFi">
+WiFi
+</label>
+
+
+
+<label>
+<input type="checkbox" value="Charging Port">
+Charging Port
+</label>
+
+
+
+<label>
+<input type="checkbox" value="Water Bottle">
+Water Bottle
+</label>
+
+
+
+<label>
+<input type="checkbox" value="Blanket">
+Blanket
+</label>
+
+
+
+<label>
+<input type="checkbox" value="GPS">
+GPS Tracking
+</label>
+
+
+
+</div>
+
+
+
+
+
+
+<!-- PRICE -->
+
+
+<h2>Pricing</h2>
+
+
+
+<div class="input-grid">
+    <div>
+        <label>Ticket Price</label>
+        <input type="number" id="price">
+    </div>
+    <div>
+    </div>
+</div>   <!-- ye line add karo -->
+
+<!-- IMAGE -->
+<h2>Bus Image</h2>
+
+
+
+
+<!-- IMAGE -->
+
+
+<h2>Bus Image</h2>
+
+
+<input type="file" id="busImage" accept="image/*">
+
+
+
+
+
+
+<button type="submit">
+
+<i class="fa-solid fa-plus"></i>
+
+Add Bus
+
+</button>
+
+
+
+</form>
+
+
+
+</div>
+
+
+
+
+<script src="js/service.js"></script>
+
+
+</body>
+
+</html>>

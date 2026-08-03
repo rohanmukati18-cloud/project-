@@ -1,0 +1,896 @@
+/* ===========================================
+        PARTNER DASHBOARD CSS - PART 1
+=========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    display:flex;
+    min-height:100vh;
+}
+
+/* ===========================
+        SIDEBAR
+=========================== */
+
+.sidebar{
+
+    width:270px;
+
+    background:linear-gradient(180deg,#0F172A,#1E3A8A);
+
+    color:#fff;
+
+    position:fixed;
+
+    left:0;
+
+    top:0;
+
+    bottom:0;
+
+    overflow:auto;
+
+}
+
+.logo{
+
+    padding:30px 20px;
+
+    text-align:center;
+
+    border-bottom:1px solid rgba(255,255,255,.1);
+
+}
+
+.logo img{
+
+    width:70px;
+
+    margin-bottom:10px;
+
+}
+
+.logo h2{
+
+    font-size:28px;
+
+}
+
+.logo span{
+
+    color:#CBD5E1;
+
+    font-size:14px;
+
+}
+
+.sidebar ul{
+
+    list-style:none;
+
+    margin-top:20px;
+
+}
+
+.sidebar ul li{
+
+    margin:8px 15px;
+
+}
+
+.sidebar ul li a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:15px;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+}
+
+.sidebar ul li a i{
+
+    width:25px;
+
+    font-size:20px;
+
+}
+
+.sidebar ul li:hover a,
+
+.sidebar ul li.active a{
+
+    background:#2563EB;
+
+}
+
+/* ===========================
+        MAIN
+=========================== */
+
+.main{
+
+    margin-left:270px;
+
+    width:calc(100% - 270px);
+
+    padding:30px;
+
+}
+
+/* ===========================
+        TOPBAR
+=========================== */
+
+.topbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:#fff;
+
+    padding:20px 30px;
+
+    border-radius:18px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.topbar h1{
+
+    font-size:30px;
+
+    color:#1E293B;
+
+}
+
+.topbar p{
+
+    color:#64748B;
+
+    margin-top:5px;
+
+}
+
+.top-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+.top-right button{
+
+    width:45px;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#EFF6FF;
+
+    color:#2563EB;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.top-right button:hover{
+
+    background:#2563EB;
+
+    color:#fff;
+
+}
+
+.profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.profile img{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+}
+
+.profile h4{
+
+    color:#1E293B;
+
+}
+
+.profile span{
+
+    color:#64748B;
+
+    font-size:13px;
+
+}
+
+/* ===========================
+        DASHBOARD CARDS
+=========================== */
+
+.cards{
+
+    margin-top:35px;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.card{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.card h3{
+
+    font-size:36px;
+
+    color:#2563EB;
+
+}
+
+.card p{
+
+    color:#64748B;
+
+    margin-top:8px;
+
+}
+
+.card i{
+
+    font-size:45px;
+
+    color:#2563EB;
+
+}
+/* ===========================================
+        PARTNER DASHBOARD CSS - PART 2
+=========================================== */
+
+
+/* ===========================
+        QUICK ACTIONS
+=========================== */
+
+.quick-actions{
+
+    margin-top:40px;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+
+.action-card{
+
+    background:#ffffff;
+
+    padding:35px 20px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    color:#1E293B;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+
+.action-card:hover{
+
+    transform:translateY(-8px);
+
+    background:#2563EB;
+
+    color:#fff;
+
+}
+
+
+
+.action-card i{
+
+    font-size:45px;
+
+    margin-bottom:15px;
+
+    color:#2563EB;
+
+}
+
+
+
+.action-card:hover i{
+
+    color:#fff;
+
+}
+
+
+
+.action-card h3{
+
+    font-size:20px;
+
+    font-weight:600;
+
+}
+
+
+
+/* ===========================
+        SECTION TITLE
+=========================== */
+
+
+.section-title{
+
+    margin-bottom:20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+
+.section-title h2{
+
+    color:#1E293B;
+
+    font-size:25px;
+
+}
+
+
+
+/* ===========================
+        RECENT SERVICES
+=========================== */
+
+
+.recent-services{
+
+    margin-top:45px;
+
+}
+
+
+
+#serviceContainer{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+
+
+.service-card{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+
+.service-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+
+
+.service-card img{
+
+    width:100%;
+
+    height:180px;
+
+    object-fit:cover;
+
+}
+
+
+
+.service-content{
+
+    padding:20px;
+
+}
+
+
+
+.service-content h3{
+
+    color:#1E293B;
+
+    margin-bottom:10px;
+
+}
+
+
+
+.service-content p{
+
+    color:#64748B;
+
+    font-size:14px;
+
+    margin:5px 0;
+
+}
+
+
+
+.price{
+
+    color:#2563EB;
+
+    font-size:20px;
+
+    font-weight:600;
+
+}
+
+
+
+/* ===========================
+        RECENT BOOKINGS
+=========================== */
+
+
+.recent-bookings{
+
+    margin-top:45px;
+
+    background:#fff;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+
+
+thead{
+
+    background:#EFF6FF;
+
+}
+
+
+
+thead th{
+
+    padding:15px;
+
+    text-align:left;
+
+    color:#1E3A8A;
+
+    font-size:15px;
+
+}
+
+
+
+tbody tr{
+
+    border-bottom:1px solid #E2E8F0;
+
+}
+
+
+
+tbody tr:hover{
+
+    background:#F8FAFC;
+
+}
+
+
+
+tbody td{
+
+    padding:15px;
+
+    color:#475569;
+
+    font-size:14px;
+
+}
+
+
+
+/* ===========================
+        STATUS DESIGN
+=========================== */
+
+
+.status-success{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+}
+
+
+
+.status-pending{
+
+    background:#FEF9C3;
+
+    color:#A16207;
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+}
+
+
+
+.status-cancel{
+
+    background:#FEE2E2;
+
+    color:#B91C1C;
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+}
+
+
+
+/* ===========================
+        EMPTY DATA MESSAGE
+=========================== */
+
+
+.empty-data{
+
+    background:#fff;
+
+    padding:40px;
+
+    text-align:center;
+
+    border-radius:18px;
+
+    color:#64748B;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.05);
+
+}
+
+
+
+.empty-data i{
+
+    font-size:50px;
+
+    margin-bottom:15px;
+
+    color:#2563EB;
+
+}
+
+
+
+/* ===========================
+        CUSTOM SCROLLBAR
+=========================== */
+
+
+.sidebar::-webkit-scrollbar{
+
+    width:6px;
+
+}
+
+
+
+.sidebar::-webkit-scrollbar-thumb{
+
+    background:#2563EB;
+
+    border-radius:20px;
+
+}
+
+
+
+/* ===========================
+        RESPONSIVE DESIGN
+=========================== */
+
+
+@media(max-width:1200px){
+
+
+.cards{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+
+.quick-actions{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+
+#serviceContainer{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+}
+
+
+
+@media(max-width:768px){
+
+
+.sidebar{
+
+    width:80px;
+
+}
+
+
+
+.logo h2,
+
+.logo span,
+
+.sidebar a{
+
+    display:none;
+
+}
+
+
+
+.logo img{
+
+    width:45px;
+
+}
+
+
+
+.main{
+
+    margin-left:80px;
+
+    width:calc(100% - 80px);
+
+    padding:15px;
+
+}
+
+
+
+.topbar{
+
+    flex-direction:column;
+
+    gap:20px;
+
+    align-items:flex-start;
+
+}
+
+
+
+.cards{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.quick-actions{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+#serviceContainer{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.recent-bookings{
+
+    overflow-x:auto;
+
+}
+
+
+
+table{
+
+    min-width:700px;
+
+}
+
+
+}
+
+
+
+@media(max-width:480px){
+
+
+.topbar h1{
+
+    font-size:22px;
+
+}
+
+
+
+.card h3{
+
+    font-size:28px;
+
+}
+
+
+
+.action-card{
+
+    padding:25px;
+
+}
+
+
+
+.profile img{
+
+    width:45px;
+
+    height:45px;
+
+}
+
+
+}
